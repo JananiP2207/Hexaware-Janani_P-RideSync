@@ -1,0 +1,20 @@
+Work item ID,Summary,Work Type,Parent,Story Points,Description
+1,Claim Registration,Epic,,,Epic for policyholder verification and initial claim submission.
+2,Document Upload,Epic,,,Epic for document checklist and supporting file uploads.
+3,Claim Tracking,Epic,,,Epic for viewing claim progress timeline and adjuster updates.
+4,Settlement Notifications,Epic,,,Epic for payout breakdown, bank details, and settlement alerts.
+5,CLM-0: Product Vision & Definition of Done (DoD),Task,,0,"Product Vision: For policyholders experiencing stressful loss events, ClaimEase is a self-service portal to register claims, upload documents, and track settlements in real time. | Definition of Done (DoD): 1. All Given/When/Then acceptance criteria pass QA. 2. Code peer-reviewed and merged. 3. File upload security & PII encryption verified. 4. Responsive UI with zero critical defects. 5. Accepted by Product Owner."
+6,US-01: Verify active policy number and details,Story,1,3,"As a policyholder, I want to verify my active policy number and personal details, so that I can start a valid claim."
+7,US-02: Select incident type & enter loss details,Story,1,3,"As a policyholder, I want to select the incident type and enter incident date and description, so that the insurer has core loss details."
+8,US-03: Save claim form as draft and resume later,Story,1,3,"As a policyholder, I want to save a partially filled claim form as a draft and resume later, so that I do not lose my progress."
+9,US-04: Review summary & receive Claim Reference Number,Story,1,2,"As a policyholder, I want to review a summary of my claim details and receive a unique Claim Reference Number upon submission, so that I have proof of registration."
+10,US-05: View checklist of required documents by claim type,Story,2,2,"As a policyholder, I want to view a checklist of required documents based on my claim type, so that I know what evidence to provide."
+11,US-06: Upload photos/PDFs with validation & secure storage,Story,2,5,"As a policyholder, I want to upload photos, PDFs, or scanned receipts from my device, so that I can submit supporting proof online. (Outlier aligned at 5 pts)"
+12,US-07: Preview, rename, or delete uploaded files,Story,2,2,"As a policyholder, I want to preview, rename, or delete uploaded files before final submission, so that I can ensure the right documents are attached."
+13,US-08: View dashboard of open and past claims,Story,3,3,"As a policyholder, I want to view a dashboard listing all my open and past claims with their current status, so that I can monitor progress at a glance."
+14,US-09: View step-by-step claim timeline with timestamps,Story,3,5,"As a policyholder, I want to view a step-by-step timeline (Submitted -> Under Review -> Approved -> Settled) with timestamps, so that I understand what stage my claim is in."
+15,US-10: View adjuster name & reply to info requests,Story,3,5,"As a policyholder, I want to see the assigned claims adjuster's name and respond to requests for additional information directly in the portal, so that my claim is not stalled."
+16,US-11: Receive automated email/SMS status alerts,Story,4,5,"As a policyholder, I want to receive automated email and SMS alerts whenever my claim status changes, so that I stay updated without logging in daily."
+17,US-12: View approved settlement & deductible breakdown,Story,4,3,"As a policyholder, I want to view a breakdown of the approved settlement amount, deductible applied, and net payout, so that I understand how my payout was calculated."
+18,US-13: Enter/confirm bank account details for payout,Story,4,8,"As a policyholder, I want to enter or confirm my bank account details for direct settlement transfer, so that I receive funds quickly."
+19,US-14: Download official PDF Settlement Advice letter,Story,4,3,"As a policyholder, I want to download an official PDF Settlement Advice letter once paid, so that I have records for personal accounting."

@@ -1,0 +1,42 @@
+Work Item ID,Parent ID,Issue Type,Summary,Description,Story Points,Priority,Labels
+1,,Epic,Browse and Search,"Product discovery, keyword search, dietary/category filtering, and real-time store stock visibility.",,High,Must-Have
+2,,Epic,Cart and Checkout,"Shopping cart item management, 1-hour delivery slot booking, promo codes, and payment processing.",,High,Must-Have
+3,,Epic,Delivery Tracking,"Order progress milestones, live delivery partner map tracking, customer notifications, and 1-click re-order.",,High,Must-Have
+4,1,Story,US-01: Search groceries by product name,"As a shopper, I want to search for groceries by product name, so that I can quickly find specific items.
+
+Acceptance Criteria:
+Given the shopper is on the home screen and has selected a local store
+When the shopper enters 'Organic Milk' in the search bar and taps Search
+Then the system displays all matching milk products available at that store along with their price, weight, and thumbnail image.",3,Highest,Must-Have
+5,1,Story,US-02: Filter products by category and dietary tags,"As a shopper, I want to filter products by category (e.g., Dairy, Produce, Bakery) and dietary tags (e.g., Vegan, Gluten-Free), so that I can browse relevant items easily.",3,High,Should-Have
+6,1,Story,US-03: View real-time local store stock availability,"As a shopper, I want to see real-time stock availability for my selected local store, so that I don't order out-of-stock products.",5,Highest,Must-Have
+7,1,Story,US-04: Ensure search results load under 2 seconds on 4G,"As a mobile shopper, I want product search results to load within 2 seconds on a 4G connection, so that I can browse groceries without delay. (Rewritten after INVEST review)",3,High,Should-Have
+8,2,Story,"US-05: Add, remove, and update item quantities in cart (Reference Story)","As a shopper, I want to add, remove, and update item quantities in my shopping cart, so that I can manage my grocery list before buying.
+
+Acceptance Criteria:
+Given the shopper has 1 loaf of Whole Wheat Bread in their cart
+When the shopper taps the '+' icon to increase the quantity to 2
+Then the item quantity updates to 2, and the cart subtotal recalculates immediately to reflect the price of 2 loaves.",2,Highest,Must-Have
+9,2,Story,US-06: Select 1-hour home-delivery time slot,"As a shopper, I want to select a preferred 1-hour home-delivery time slot at checkout, so that groceries arrive when I am home.
+
+Acceptance Criteria:
+Given the shopper is on the checkout screen with a valid delivery address
+When the shopper selects an available 1-hour slot (e.g., 6:00 PM - 7:00 PM) and taps Confirm Slot
+Then the slot is reserved for 10 minutes while the shopper completes payment.",5,Highest,Must-Have
+10,2,Story,US-07: Apply promotional discount codes at checkout,"As a shopper, I want to apply a promotional discount code to my cart, so that I can save money on my order.
+
+Acceptance Criteria (Negative Scenario):
+Given the shopper has items worth Rs. 350 in their cart and a promo code 'SAVE100' requires a minimum order of Rs. 500
+When the shopper enters 'SAVE100' and taps Apply
+Then the system rejects the code, leaves the cart total unchanged, and displays the error message: 'Minimum order value of Rs. 500 required for this promo code.'",3,Medium,Could-Have
+11,2,Story,US-08a: Pay via Cash on Delivery (COD),"As a shopper, I want to pay for my order using Cash on Delivery (COD), so that I can pay when the groceries arrive at my doorstep. (Split from US-08 after INVEST review)",2,Highest,Must-Have
+12,2,Story,US-08b: Pay online via UPI or Credit/Debit Card,"As a shopper, I want to pay online via UPI or Credit/Debit Card through a payment gateway, so that I can complete contactless payment at checkout. (Split from US-08 after INVEST review)",8,Highest,Must-Have
+13,3,Story,US-09: View order status stages (Confirmed to Delivered),"As a shopper, I want to view my order status (Confirmed, Packed, Out for Delivery, Delivered), so that I know the progress of my groceries.
+
+Acceptance Criteria:
+Given the shopper has placed a confirmed order
+When the store packer marks the order as packed in the store system
+Then the shopper's Order Details screen updates the status badge from Confirmed to Packed within 30 seconds.",3,Highest,Must-Have
+14,3,Story,US-10: Track live delivery partner location on map,"As a shopper, I want to track my delivery partner's live location on a map once the order is dispatched, so that I know the exact arrival time.",8,Medium,Could-Have
+15,3,Story,US-11: Receive SMS/Push notifications for order milestones,"As a shopper, I want to receive SMS/push notifications when my order is out for delivery and when it arrives, so that I don't miss the delivery.",3,High,Should-Have
+16,3,Story,US-12: View past orders and 1-click re-order,"As a shopper, I want to view my past orders and re-order all items with one click, so that I can save time on weekly grocery shopping.",3,Low,Wont-Have-MVP
